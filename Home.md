@@ -33,9 +33,7 @@ chmod +x export-sut-cp # you need to do this just once.
 ## this should create a jacoco.exec file in the `absolute/path/of/tacoco/root`
 ~~~
 
-## Running ExecAnalyzer utility to parse the `jacoco.exec` file
-
-### Help Menu
+## Tacoco (Launcher)
 
 ```
 tacoco$ mvn -q exec:java -Plauncher -Dtacoco.help
@@ -46,6 +44,15 @@ usage: mvn exec:java -q -Plauncher [arguments]
 Arguments:
 -Dtacoco.sut=<dir>		(Required) Absolute-path of system-
 				under-test's root.
+-Dtacoco.inst=<*.jar>		(Required) Absolute path of jar
+				reposnsible for instrumentation
+				through a java-agent.
+-Dtacoco.inst.arg=<agent args>	(Optional) Arguments for the
+				java agent in the instrumenter jar.
+-Dtacoco.inst.mem=<memory>	(Default: -Xmx1536M) Runtime memory
+				for the instrumenter.
+-Dtacoco.inst.xboot=<classpath>	(Optional) -Xbootclasspath/p option
+				for the instrumenter.
 -Dtacoco.home=<dir>		(Defalult: current dir) Tacoco's Home dir
 -Dtacoco.project=<string>	(Default: ID from sut's build system)
 				MAVEN: GroupID.ArtifactID
@@ -58,6 +65,7 @@ Arguments:
 -Dtacoco.help			Prints this message and exits (with 0).
 ```
 
+## Running ExecAnalyzer utility to parse the `jacoco.exec` file
 ### Help Menu
 
 ```
