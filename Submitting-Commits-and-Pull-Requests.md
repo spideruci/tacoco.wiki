@@ -1,0 +1,5 @@
+Guidelines for Submitting Commits and Pull Requests:
+
+- Write Junit Tests for your changes. If you cannot write any automated test, justify your reasons and give instructions on how to test your changes manually.
+- Run `mvn validate && mvn test` and make sure that it passes. Pull requests will be halted, if `mvn validate && mvn test` is not passing.
+- Proper commit comments are highly encouraged.
