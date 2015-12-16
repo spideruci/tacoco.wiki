@@ -43,17 +43,11 @@ Tacoco: Launcher
 usage: mvn exec:java -q -Plauncher [arguments]
 
 Arguments:
--Dtacoco.sut=<dir>		(Required) Absolute-path of system-
-				under-test's root.
--Dtacoco.inst=<*.jar>		(Required) Absolute path of jar
-				reposnsible for instrumentation
-				through a java-agent.
--Dtacoco.inst.arg=<agent args>	(Optional) Arguments for the
-				java agent in the instrumenter jar.
--Dtacoco.inst.mem=<memory>	(Default: -Xmx1536M) Runtime memory
-				for the instrumenter.
--Dtacoco.inst.xboot=<classpath>	(Optional) -Xbootclasspath/p option
-				for the instrumenter.
+-Dtacoco.sut=<dir>              (Required) Absolute-path of system-
+                                under-test's root.
+-Danalyzer.opts                 (Required) Specify configuration file which holds jvm and tacoco options 
+-Dtacoco.listeners=             Test listeners which implements ITacocoTestListener
+-Dtacoco.analyzer=              Analyzer classes which implements AbstractAnalyzer or AbstractRuntimeAnalyzer
 -Dtacoco.home=<dir>		(Defalult: current dir) Tacoco's Home dir
 -Dtacoco.project=<string>	(Default: ID from sut's build system)
 				MAVEN: GroupID.ArtifactID
@@ -63,5 +57,6 @@ Arguments:
 -Dtacoco.log=<on/off>		(Default: off) Print Detailed Logs
 -Dtacoco.outdir=<dir>		(Default: tacoco.home/tacoco_out)
 -Dtacoco.db			Dump exec output to sqlite3 db file
--Dtacoco.help			Prints this message and exits (with 0).
+-Dtacoco.help			Prints this message and exits (with 0)
+
 ```
