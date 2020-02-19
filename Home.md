@@ -2,7 +2,7 @@
 Welcome to the tacoco wiki!
 
 ## Compiling Tacoco
-1. Install [Primitive Hamcrest (https://github.com/inf295uci-2015/primitive-hamcrest)](https://github.com/inf295uci-2015/primitive-hamcrest) in your local repository (check instruction in given in primitive-hamcrest's Readme.md).
+1. Install [Primitive Hamcrest (https://github.com/spideruci/primitive-hamcrest)](https://github.com/spideruci/primitive-hamcrest) in your local repository (check instruction in given in primitive-hamcrest's Readme.md).
 2. Run `mvn compile` as a sanity check to make sure that there are no compile-time errors.
 3. Run `mvn test` to make sure that tacoco is working against its own test-cases.
 
