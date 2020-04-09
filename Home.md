@@ -2,9 +2,12 @@
 Welcome to the tacoco wiki!
 
 ## Compiling Tacoco
+
 1. Install [Primitive Hamcrest (https://github.com/spideruci/primitive-hamcrest)](https://github.com/spideruci/primitive-hamcrest) in your local repository (check instruction in given in primitive-hamcrest's Readme.md).
 2. Run `mvn compile` as a sanity check to make sure that there are no compile-time errors.
 3. Run `mvn test` to make sure that tacoco is working against its own test-cases.
+
+If you want to run the integration tests or run mvn install, make sure to update your maven settings.xml (typically located at $HOME/.m2/settings.xml) to allow for pulling maven packages from github packages, see [here](https://github.com/spideruci/tacoco/pull/108) and [here](https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-apache-maven-for-use-with-github-packages#authenticating-with-a-personal-access-token) for more info.
 
 ## Analyzing with Tacoco
 
